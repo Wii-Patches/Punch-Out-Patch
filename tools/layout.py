@@ -11,12 +11,13 @@ never touches.  The first 0x20 bytes are skipped: the word at 0x80001800 is
 overwritten by the OS early on.  Each feature gets a fixed window so the patches
 can be combined freely.  The routines hold no variables of their own.
 """
+
 CAVE_BASE = 0x80001820
 CAVE_LIMIT = 0x80003000
 
-GC_BASE = 0x80001820          # GameCube controller hook trampolines
+GC_BASE = 0x80001820  # GameCube controller hook trampolines
 GC_END = 0x80002400
-CC_BASE = 0x80002400          # Classic Controller hook trampolines
+CC_BASE = 0x80002400  # Classic Controller hook trampolines
 CC_END = 0x80003000
 
-WINDOWS = {'gc': (GC_BASE, GC_END), 'cc': (CC_BASE, CC_END)}
+WINDOWS = {"gc": (GC_BASE, GC_END), "cc": (CC_BASE, CC_END)}
